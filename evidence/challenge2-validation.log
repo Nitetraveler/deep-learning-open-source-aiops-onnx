@@ -1,0 +1,8 @@
+Run C: 5f525d7b2c4044c6b1e78f151e1d064b
+Parameters: 11924
+Validation loss: 0.20245793461799622
+FP32 F1: 0.9556794834164954
+FP32 ORT latency: 0.15754129100002956
+PASS: LSTM architecture tracked
+PASS: 25 training epochs verified
+PASS: FP32 sequence model exported

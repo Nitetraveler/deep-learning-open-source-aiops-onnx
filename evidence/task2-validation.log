@@ -1,0 +1,9 @@
+PASS: TODO 1 sliding windows
+PASS: TODO 2 train-only scaler
+train scaled mean: [0.01 0.01 0.   0.  ]
+train scaled std: [1. 1. 1. 1.]
+PASS: All window dimensions
+PASS: All 1,722 anomalous window labels
+PASS: Train-only scaling verified
+PASS: No data leakage in scaler fitting
+Task 2 OK

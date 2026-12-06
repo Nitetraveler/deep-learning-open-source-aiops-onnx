@@ -1,0 +1,10 @@
+dense parameters: 18704
+PASS: dense batch 1 (1, 32, 4)
+PASS: dense batch 7 (7, 32, 4)
+PASS: dense batch 64 (64, 32, 4)
+lstm parameters: 11924
+PASS: lstm batch 1 (1, 32, 4)
+PASS: lstm batch 7 (7, 32, 4)
+PASS: lstm batch 64 (64, 32, 4)
+PASS: Dense architecture preserved
+PASS: LSTM architecture operational

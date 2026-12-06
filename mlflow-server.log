@@ -1,0 +1,5 @@
+nohup: ignoring input
+[2026-12-06 14:13:15 +0000] [40798] [INFO] Starting gunicorn 22.0.0
+[2026-12-06 14:13:15 +0000] [40798] [INFO] Listening at: http://127.0.0.1:5000 (40798)
+[2026-12-06 14:13:15 +0000] [40798] [INFO] Using worker: sync
+[2026-12-06 14:13:15 +0000] [40799] [INFO] Booting worker with pid: 40799

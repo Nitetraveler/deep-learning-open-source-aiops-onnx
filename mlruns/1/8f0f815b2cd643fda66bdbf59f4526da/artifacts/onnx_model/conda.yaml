@@ -1,0 +1,10 @@
+channels:
+- conda-forge
+dependencies:
+- python=3.12.3
+- pip<=24.1.2
+- pip:
+  - mlflow==2.14.3
+  - onnxruntime==1.18.1
+  - onnx==1.16.1
+name: mlflow-env

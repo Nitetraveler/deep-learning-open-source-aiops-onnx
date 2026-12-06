@@ -1,0 +1,13 @@
+PASS: Published c720e508346f485ba98b75301b4c3971 fp32
+PASS: Published 8f0f815b2cd643fda66bdbf59f4526da fp32
+PASS: Published 5f525d7b2c4044c6b1e78f151e1d064b fp32
+Registered model 'aiops-window-ae' already exists. Creating a new version of this model...
+2026/12/06 14:26:47 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: aiops-window-ae, version 4
+Created version '4' of model 'aiops-window-ae'.
+PASS: Published 5f525d7b2c4044c6b1e78f151e1d064b int8
+Version: 4 Variant: int8 Run: 5f525d7b2c4044c6b1e78f151e1d064b
+Version: 3 Variant: fp32 Run: 5f525d7b2c4044c6b1e78f151e1d064b
+Version: 2 Variant: fp32 Run: 8f0f815b2cd643fda66bdbf59f4526da
+Version: 1 Variant: fp32 Run: c720e508346f485ba98b75301b4c3971
+INT8 candidate version: 4
+PASS: All deployment bundles published

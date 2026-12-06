@@ -1,0 +1,2 @@
+aiops-ae CPU 0.12% MEM 55.17MiB / 512MiB
+aiops-ae-green CPU 0.13% MEM 65.03MiB / 512MiB

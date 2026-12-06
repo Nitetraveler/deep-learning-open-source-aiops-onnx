@@ -1,0 +1,4 @@
+e29c6869a22d0716dea9727f8cf0663d2ed37f47cce94b083db64faa742296d0  service/model/ae.onnx
+35acede78be51ce7a9373123fff6c7d4a54146fee4b3ec9eba82ba6e8f6a0c61  service/model/model_config.json
+c099d7d9934bc09520ded6e584c2d5569e802be560e14b1a4386d4836d6fc836  service/model/scaler.json
+745b0e297bd08235da2e18c993f358eee9c332a5fb36af695d69da40a5166902  service/model/threshold.json

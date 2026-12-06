@@ -1,0 +1,11 @@
+{
+  "run_id": "5f525d7b2c4044c6b1e78f151e1d064b",
+  "variant": "int8",
+  "files": {
+    "ae.onnx": "b2cd0fcecdb478f50b2c5c6e27c859ac6fd2912ade399146455913d0a65b5f93",
+    "model_config.json": "988b872b9e95c1a55089832d689a1674b822fa122f5c892db794d6ff7637fe84",
+    "scaler.json": "c099d7d9934bc09520ded6e584c2d5569e802be560e14b1a4386d4836d6fc836",
+    "test_scores.npy": "79ce7f6a53310b8632e7fe2649517c935a98a98c40ca304c16ec61eeaf1c93e1",
+    "threshold.json": "a3ac86906397e2c8dc92954cb9a570fc151fbb1adc63fbf582f9cb3d237d0650"
+  }
+}

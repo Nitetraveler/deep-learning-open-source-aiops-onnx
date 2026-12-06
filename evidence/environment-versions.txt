@@ -1,0 +1,17 @@
+PASS: torch              2.3.1+cpu
+PASS: numpy              1.26.4
+PASS: pandas             2.2.2
+PASS: scikit-learn       1.5.1
+PASS: onnx               1.16.1
+PASS: onnxruntime        1.18.1
+PASS: mlflow             2.14.3
+PASS: requests           2.32.3
+PASS: pip-licenses       4.4.0
+PASS: matplotlib         3.9.2
+PASS: setuptools         70.3.0
+PASS: SQLAlchemy         2.0.31
+PASS: alembic            1.13.2
+CUDA: False
+MKLDNN: True
+PyTorch threads: 2
+PASS: Complete pinned stack verified

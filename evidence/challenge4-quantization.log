@@ -1,0 +1,71 @@
+WARNING:root:Please consider to run pre-processing before quantization. Refer to example: https://github.com/microsoft/onnxruntime-inference-examples/blob/main/quantization/image_classification/cpu/ReadMe.md 
+fp32 operators: ['Add', 'Concat', 'Constant', 'ConstantOfShape', 'Expand', 'Gather', 'Gemm', 'LSTM', 'MatMul', 'Shape', 'Squeeze', 'Tile', 'Transpose', 'Unsqueeze']
+fp32 {
+  "bytes": 52047,
+  "ort_ms_b1": 0.09353904950000924,
+  "threshold": 0.32167695522308287,
+  "percentile": 99.5,
+  "f1": 0.9556794834164954,
+  "precision": 0.9661721068249258,
+  "recall": 0.9454123112659698,
+  "fpr": 0.006845202353788879,
+  "tp": 1628,
+  "fp": 57,
+  "fn": 94,
+  "tn": 8270,
+  "operators": [
+    "Add",
+    "Concat",
+    "Constant",
+    "ConstantOfShape",
+    "Expand",
+    "Gather",
+    "Gemm",
+    "LSTM",
+    "MatMul",
+    "Shape",
+    "Squeeze",
+    "Tile",
+    "Transpose",
+    "Unsqueeze"
+  ]
+}
+int8 operators: ['Add', 'Cast', 'Concat', 'Constant', 'ConstantOfShape', 'DynamicQuantizeLSTM', 'DynamicQuantizeLinear', 'Expand', 'Gather', 'MatMulInteger', 'Mul', 'Shape', 'Squeeze', 'Tile', 'Transpose', 'Unsqueeze']
+int8 {
+  "bytes": 22312,
+  "ort_ms_b1": 0.12190086099997188,
+  "threshold": 0.3244699072837829,
+  "percentile": 99.5,
+  "f1": 0.9550396708786365,
+  "precision": 0.966686496133254,
+  "recall": 0.9436701509872242,
+  "fpr": 0.006725111084424163,
+  "tp": 1625,
+  "fp": 56,
+  "fn": 97,
+  "tn": 8271,
+  "operators": [
+    "Add",
+    "Cast",
+    "Concat",
+    "Constant",
+    "ConstantOfShape",
+    "DynamicQuantizeLSTM",
+    "DynamicQuantizeLinear",
+    "Expand",
+    "Gather",
+    "MatMulInteger",
+    "Mul",
+    "Shape",
+    "Squeeze",
+    "Tile",
+    "Transpose",
+    "Unsqueeze"
+  ]
+}
+Comparison: {
+  "size_reduction_pct": 57.13105462370549,
+  "speedup": 0.7673370699164366,
+  "f1_change": -0.0006398125378589414
+}
+PASS: INT8 quantisation and evaluation completed

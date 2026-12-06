@@ -1,0 +1,3 @@
+threads=1 elapsed=0.3380s
+threads=2 elapsed=0.3404s
+PASS: Thread benchmark completed

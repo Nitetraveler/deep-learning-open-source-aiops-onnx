@@ -1,0 +1,4 @@
+Run              Bottleneck        F1   Val loss     ORT ms
+ae-h64-b16               16    0.9630     0.1675     0.0164
+ae-h64-b4                 4    0.9573     0.1949     0.0145
+PASS: Both candidates compared through REST API

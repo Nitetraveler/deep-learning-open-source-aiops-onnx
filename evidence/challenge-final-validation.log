@@ -1,0 +1,11 @@
+PASS C1: Required LSTM architecture
+PASS C2: Architecture-aware training and tracking
+PASS C3: Genuine INT8 LSTM quantisation
+PASS C4: FP32 and INT8 metrics tracked
+PASS C5: Conditional promotion policy
+PASS C6: Blue/green deployment and replay parity
+Verified registry bundle: champion
+Verified registry bundle: challenger
+PASS C7: Registry-managed deployment bundles
+----
+challenge_passed=7 challenge_failed=0

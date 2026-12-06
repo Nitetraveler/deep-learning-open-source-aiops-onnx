@@ -1,0 +1,1 @@
+/home/ubuntu/dl-aiops/models/registry-cache/champion-v1-0_nyjwjy/deployment/fp32

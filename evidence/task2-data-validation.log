@@ -1,0 +1,7 @@
+PASS: 20,160 telemetry records
+PASS: 1,350 anomalous minutes
+PASS: 12 labelled incidents
+PASS: Four incident categories
+PASS: No missing values
+PASS: Chronological one-minute sampling
+PASS: Training and validation periods anomaly-free

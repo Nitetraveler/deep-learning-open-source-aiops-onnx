@@ -1,0 +1,5 @@
+rows=20160 anomalous_minutes=1350
+  cpu_spike             270
+  error_burst           210
+  latency_degradation   360
+  memory_leak           510

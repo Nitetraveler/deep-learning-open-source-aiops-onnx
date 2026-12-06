@@ -1,0 +1,1 @@
+{"status":"ok","run_id":"c720e508346f485ba98b75301b4c3971","threshold":0.27146123170852654,"window":32,"features":["cpu_pct","mem_pct","latency_ms","error_rate_pct"],"ort_threads":1}

@@ -1,0 +1,1 @@
+/home/ubuntu/dl-aiops/models/registry-cache/challenger-v4-680j01ok/deployment/int8

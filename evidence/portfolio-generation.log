@@ -1,0 +1,34 @@
+PASS: portfolio/01-system-architecture.png
+PASS: portfolio/02-telemetry-cpu_pct.png
+PASS: portfolio/03-telemetry-mem_pct.png
+PASS: portfolio/04-telemetry-latency_ms.png
+PASS: portfolio/05-telemetry-error_rate_pct.png
+PASS: portfolio/06-anomaly-distribution.png
+PASS: portfolio/07-chronological-split.png
+PASS: portfolio/08-window-counts.png
+PASS: portfolio/09-dense-architecture.png
+PASS: portfolio/10-lstm-architecture.png
+PASS: portfolio/11-training-run-a.png
+PASS: portfolio/12-training-run-b.png
+PASS: portfolio/13-training-run-c.png
+PASS: portfolio/14-parameter-comparison.png
+PASS: portfolio/15-f1-comparison.png
+PASS: portfolio/16-precision-comparison.png
+PASS: portfolio/17-recall-comparison.png
+PASS: portfolio/18-fpr-comparison.png
+PASS: portfolio/19-champion-confusion-matrix.png
+PASS: portfolio/20-roc-curves.png
+PASS: portfolio/21-precision-recall-curves.png
+PASS: portfolio/22-anomaly-score-timeline.png
+PASS: portfolio/23-int8-compression.png
+PASS: portfolio/24-inference-latency.png
+PASS: portfolio/25-http-latency-percentiles.png
+PASS: portfolio/26-scaler-skew-investigation.png
+PASS: portfolio/27-int8-parity-recovery.png
+PASS: portfolio/28-promotion-policy.png
+PASS: portfolio/29-blue-green-deployment.png
+PASS: portfolio/30-final-acceptance.png
+=======================================================
+PASS: All 30 engineering graphics generated and verified
+Author: Tariq Hussain
+=======================================================

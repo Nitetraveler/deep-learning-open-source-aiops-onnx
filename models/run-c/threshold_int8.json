@@ -1,0 +1,32 @@
+{
+  "bytes": 22312,
+  "ort_ms_b1": 0.12190086099997188,
+  "threshold": 0.3244699072837829,
+  "percentile": 99.5,
+  "f1": 0.9550396708786365,
+  "precision": 0.966686496133254,
+  "recall": 0.9436701509872242,
+  "fpr": 0.006725111084424163,
+  "tp": 1625,
+  "fp": 56,
+  "fn": 97,
+  "tn": 8271,
+  "operators": [
+    "Add",
+    "Cast",
+    "Concat",
+    "Constant",
+    "ConstantOfShape",
+    "DynamicQuantizeLSTM",
+    "DynamicQuantizeLinear",
+    "Expand",
+    "Gather",
+    "MatMulInteger",
+    "Mul",
+    "Shape",
+    "Squeeze",
+    "Tile",
+    "Transpose",
+    "Unsqueeze"
+  ]
+}

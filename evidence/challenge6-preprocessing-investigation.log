@@ -1,0 +1,8 @@
+Offline input dtype: float32
+Serving input dtype: float32
+Maximum preprocessing difference: 1.52587890625e-05
+Different input elements: 1156770
+Maximum score difference from previous offline: 0.0039825439453125
+Classification agreement with previous offline: 10049 / 10049
+Independent offline F1: 0.9550396708786365
+PASS: Independent offline scores regenerated

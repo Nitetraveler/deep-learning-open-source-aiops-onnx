@@ -1,0 +1,22 @@
+{
+  "incumbent": {
+    "version": "1",
+    "run_id": "c720e508346f485ba98b75301b4c3971",
+    "variant": "fp32",
+    "f1": 0.9629629629629629,
+    "ort_ms_b1": 0.01636102149996077
+  },
+  "candidate": {
+    "version": "4",
+    "run_id": "5f525d7b2c4044c6b1e78f151e1d064b",
+    "variant": "int8",
+    "f1": 0.9550396708786365,
+    "ort_ms_b1": 0.12190086099997188
+  },
+  "minimum_f1": 0.9529629629629629,
+  "f1_condition_pass": true,
+  "latency_condition_pass": false,
+  "decision": "retained_incumbent",
+  "champion_version": "1"
+}
+PASS: Conditional promotion policy executed

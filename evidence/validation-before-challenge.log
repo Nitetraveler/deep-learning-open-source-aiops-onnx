@@ -1,0 +1,20 @@
+PASS  T1 torch is CPU build
+PASS  T1 lock file and licence report
+PASS  T2 telemetry has 20160 rows
+PASS  T2 windows shapes and labels
+PASS  T3 run-a weights and config
+PASS  T4 run-a F1 >= 0.6 at p99.5
+PASS  T5 ONNX model valid
+PASS  T6 MLflow server healthy
+PASS  T6 >= 2 tracked runs
+PASS  T6 >= 2 registered versions
+PASS  T6 champion alias set
+PASS  T7 container healthy
+PASS  T7 image has no torch
+PASS  T7 normal window not flagged
+PASS  T7 cpu spike flagged as cpu_pct
+PASS  T7 bad shape returns 422
+PASS  T8 Prometheus metrics exported
+PASS  T8 serving parity on champion
+----
+passed=18 failed=0

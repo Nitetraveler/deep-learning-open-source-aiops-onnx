@@ -1,0 +1,28 @@
+artifact_path: onnx_model
+flavors:
+  onnx:
+    code: null
+    data: model.onnx
+    onnx_session_options: null
+    onnx_version: 1.16.1
+    providers:
+    - CUDAExecutionProvider
+    - CPUExecutionProvider
+  python_function:
+    data: model.onnx
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.onnx
+    python_version: 3.12.3
+mlflow_version: 2.14.3
+model_size_bytes: 52605
+model_uuid: ff688b8541d44b4987172850395451ef
+run_id: 5f525d7b2c4044c6b1e78f151e1d064b
+signature:
+  inputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1, 32,
+    4]}}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1,
+    32, 4]}}]'
+  params: null
+utc_time_created: '2026-12-06 14:24:32.957662'

@@ -1,0 +1,13 @@
+{
+  "scores": [
+    0.14381657540798187,
+    1.506148338317871,
+    30.604694366455078
+  ],
+  "is_anomaly": [
+    false,
+    true,
+    true
+  ]
+}
+PASS: Batch scoring verified

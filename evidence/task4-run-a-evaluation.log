@@ -1,0 +1,8 @@
+threshold (p99.5 of val error) = 0.2715
+TP=1625 FP=28 FN=97 TN=8299
+precision=0.983 recall=0.944 f1=0.963 fpr=0.0034
+  recall[cpu_spike           ] = 0.978  (windows=363)
+  recall[error_burst         ] = 1.000  (windows=303)
+  recall[latency_degradation ] = 1.000  (windows=453)
+  recall[memory_leak         ] = 0.852  (windows=603)
+logged to run c720e508346f485ba98b75301b4c3971

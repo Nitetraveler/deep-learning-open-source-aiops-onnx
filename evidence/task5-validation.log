@@ -1,0 +1,7 @@
+PASS: Dynamic batch 1 (1, 32, 4)
+PASS: Dynamic batch 7 (7, 32, 4)
+PASS: Dynamic batch 300 (300, 32, 4)
+PASS: Incorrect input shape rejected
+Registered versions: [1]
+PASS: ONNX graph valid
+Task 5 OK

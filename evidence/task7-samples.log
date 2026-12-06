@@ -1,0 +1,4 @@
+samples/normal.json rows=32 start=2024-03-08 00:00:00 type=normal
+samples/cpu_spike.json rows=32 start=2024-03-08 10:10:00 type=cpu_spike
+samples/latency.json rows=32 start=2024-03-08 20:30:00 type=latency_degradation
+samples/bad_shape.json rows=31 start=2024-03-08 00:00:00 type=normal

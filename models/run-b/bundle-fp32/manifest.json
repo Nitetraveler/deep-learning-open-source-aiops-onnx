@@ -1,0 +1,11 @@
+{
+  "run_id": "8f0f815b2cd643fda66bdbf59f4526da",
+  "variant": "fp32",
+  "files": {
+    "ae.onnx": "3ef70812027fe24a4173062445fd5d01896d11f456e1904e03019c2d629ad314",
+    "model_config.json": "57b5dabadd8291b261a7963222813a84c54a5218bbbe13571cdb575e67813b8c",
+    "scaler.json": "c099d7d9934bc09520ded6e584c2d5569e802be560e14b1a4386d4836d6fc836",
+    "test_scores.npy": "45ecdf3cdbc79cc5203d8c450c559973069e23dcb5e13d65aee286e3264807c4",
+    "threshold.json": "63bfa5559e2ff48912f6cdba4333fd5f27c3b302b6ca07bd6ad9572a65e468f9"
+  }
+}

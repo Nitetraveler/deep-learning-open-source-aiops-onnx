@@ -1,0 +1,9 @@
+threshold (p99.0 of val error) = 0.2528
+TP=1632 FP=66 FN=90 TN=8261
+precision=0.961 recall=0.948 f1=0.954 fpr=0.0079
+  recall[cpu_spike           ] = 0.981  (windows=363)
+  recall[error_burst         ] = 1.000  (windows=303)
+  recall[latency_degradation ] = 1.000  (windows=453)
+  recall[memory_leak         ] = 0.862  (windows=603)
+Sensitivity analysis saved: models/run-a/sensitivity-p99.0.json
+Official deployment calibration unchanged

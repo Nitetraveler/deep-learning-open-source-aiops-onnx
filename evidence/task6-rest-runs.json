@@ -1,0 +1,390 @@
+{
+  "runs": [
+    {
+      "info": {
+        "run_uuid": "c720e508346f485ba98b75301b4c3971",
+        "experiment_id": "1",
+        "run_name": "ae-h64-b16",
+        "user_id": "ubuntu",
+        "status": "FINISHED",
+        "start_time": 1796566237235,
+        "end_time": 1796566375570,
+        "artifact_uri": "/home/ubuntu/dl-aiops/mlruns/1/c720e508346f485ba98b75301b4c3971/artifacts",
+        "lifecycle_stage": "active",
+        "run_id": "c720e508346f485ba98b75301b4c3971"
+      },
+      "data": {
+        "metrics": [
+          {
+            "key": "train_loss",
+            "value": 0.1600453341605773,
+            "timestamp": 1796566242864,
+            "step": 25
+          },
+          {
+            "key": "val_loss",
+            "value": 0.16753630340099335,
+            "timestamp": 1796566242864,
+            "step": 25
+          },
+          {
+            "key": "train_seconds",
+            "value": 5.7342430490000424,
+            "timestamp": 1796566242892,
+            "step": 0
+          },
+          {
+            "key": "threshold",
+            "value": 0.27146123170852654,
+            "timestamp": 1796566332515,
+            "step": 0
+          },
+          {
+            "key": "precision",
+            "value": 0.9830611010284331,
+            "timestamp": 1796566332515,
+            "step": 0
+          },
+          {
+            "key": "recall",
+            "value": 0.9436701509872242,
+            "timestamp": 1796566332515,
+            "step": 0
+          },
+          {
+            "key": "f1",
+            "value": 0.9629629629629629,
+            "timestamp": 1796566332515,
+            "step": 0
+          },
+          {
+            "key": "fpr",
+            "value": 0.0033625555422120814,
+            "timestamp": 1796566332515,
+            "step": 0
+          },
+          {
+            "key": "recall_cpu_spike",
+            "value": 0.977961432506887,
+            "timestamp": 1796566332515,
+            "step": 0
+          },
+          {
+            "key": "recall_error_burst",
+            "value": 1.0,
+            "timestamp": 1796566332515,
+            "step": 0
+          },
+          {
+            "key": "recall_latency_degradation",
+            "value": 1.0,
+            "timestamp": 1796566332515,
+            "step": 0
+          },
+          {
+            "key": "recall_memory_leak",
+            "value": 0.8524046434494196,
+            "timestamp": 1796566332515,
+            "step": 0
+          },
+          {
+            "key": "onnx_max_abs_diff",
+            "value": 0.0,
+            "timestamp": 1796566374890,
+            "step": 0
+          },
+          {
+            "key": "torch_ms_b1",
+            "value": 0.08321618600007241,
+            "timestamp": 1796566374890,
+            "step": 0
+          },
+          {
+            "key": "ort_ms_b1",
+            "value": 0.01636102149996077,
+            "timestamp": 1796566374890,
+            "step": 0
+          },
+          {
+            "key": "torch_ms_b256",
+            "value": 0.22027446000038253,
+            "timestamp": 1796566374890,
+            "step": 0
+          },
+          {
+            "key": "ort_ms_b256",
+            "value": 0.1280264850004187,
+            "timestamp": 1796566374890,
+            "step": 0
+          }
+        ],
+        "params": [
+          {
+            "key": "model_dir",
+            "value": "models/run-a"
+          },
+          {
+            "key": "run_name",
+            "value": "ae-h64-b16"
+          },
+          {
+            "key": "epochs",
+            "value": "25"
+          },
+          {
+            "key": "batch_size",
+            "value": "64"
+          },
+          {
+            "key": "lr",
+            "value": "0.001"
+          },
+          {
+            "key": "hidden",
+            "value": "64"
+          },
+          {
+            "key": "bottleneck",
+            "value": "16"
+          },
+          {
+            "key": "seed",
+            "value": "42"
+          },
+          {
+            "key": "n_params",
+            "value": "18704"
+          },
+          {
+            "key": "torch_version",
+            "value": "2.3.1+cpu"
+          },
+          {
+            "key": "window",
+            "value": "32"
+          },
+          {
+            "key": "threshold_percentile",
+            "value": "99.5"
+          }
+        ],
+        "tags": [
+          {
+            "key": "mlflow.user",
+            "value": "ubuntu"
+          },
+          {
+            "key": "mlflow.source.name",
+            "value": "src/train.py"
+          },
+          {
+            "key": "mlflow.source.type",
+            "value": "LOCAL"
+          },
+          {
+            "key": "mlflow.runName",
+            "value": "ae-h64-b16"
+          },
+          {
+            "key": "mlflow.log-model.history",
+            "value": "[{\"run_id\": \"c720e508346f485ba98b75301b4c3971\", \"artifact_path\": \"onnx_model\", \"utc_time_created\": \"2026-12-06 14:12:54.904358\", \"flavors\": {\"python_function\": {\"loader_module\": \"mlflow.onnx\", \"python_version\": \"3.12.3\", \"data\": \"model.onnx\", \"env\": {\"conda\": \"conda.yaml\", \"virtualenv\": \"python_env.yaml\"}}, \"onnx\": {\"onnx_version\": \"1.16.1\", \"data\": \"model.onnx\", \"providers\": [\"CUDAExecutionProvider\", \"CPUExecutionProvider\"], \"onnx_session_options\": null, \"code\": null}}, \"model_uuid\": \"c1ebfc232e1b4ea5aae917905a25ccfa\", \"mlflow_version\": \"2.14.3\", \"signature\": {\"inputs\": \"[{\\\"type\\\": \\\"tensor\\\", \\\"tensor-spec\\\": {\\\"dtype\\\": \\\"float32\\\", \\\"shape\\\": [-1, 32, 4]}}]\", \"outputs\": \"[{\\\"type\\\": \\\"tensor\\\", \\\"tensor-spec\\\": {\\\"dtype\\\": \\\"float32\\\", \\\"shape\\\": [-1, 32, 4]}}]\", \"params\": null}, \"model_size_bytes\": 76712}]"
+          }
+        ]
+      },
+      "inputs": {}
+    },
+    {
+      "info": {
+        "run_uuid": "8f0f815b2cd643fda66bdbf59f4526da",
+        "experiment_id": "1",
+        "run_name": "ae-h64-b4",
+        "user_id": "ubuntu",
+        "status": "FINISHED",
+        "start_time": 1796566409906,
+        "end_time": 1796566422662,
+        "artifact_uri": "/home/ubuntu/dl-aiops/mlruns/1/8f0f815b2cd643fda66bdbf59f4526da/artifacts",
+        "lifecycle_stage": "active",
+        "run_id": "8f0f815b2cd643fda66bdbf59f4526da"
+      },
+      "data": {
+        "metrics": [
+          {
+            "key": "train_loss",
+            "value": 0.18915232954913103,
+            "timestamp": 1796566414216,
+            "step": 25
+          },
+          {
+            "key": "val_loss",
+            "value": 0.1948598474264145,
+            "timestamp": 1796566414216,
+            "step": 25
+          },
+          {
+            "key": "train_seconds",
+            "value": 4.404740452000169,
+            "timestamp": 1796566414262,
+            "step": 0
+          },
+          {
+            "key": "threshold",
+            "value": 0.3103006291389464,
+            "timestamp": 1796566418168,
+            "step": 0
+          },
+          {
+            "key": "precision",
+            "value": 0.9776029055690073,
+            "timestamp": 1796566418168,
+            "step": 0
+          },
+          {
+            "key": "recall",
+            "value": 0.937862950058072,
+            "timestamp": 1796566418168,
+            "step": 0
+          },
+          {
+            "key": "f1",
+            "value": 0.9573206876111441,
+            "timestamp": 1796566418168,
+            "step": 0
+          },
+          {
+            "key": "fpr",
+            "value": 0.004443376966494536,
+            "timestamp": 1796566418168,
+            "step": 0
+          },
+          {
+            "key": "recall_cpu_spike",
+            "value": 0.9669421487603306,
+            "timestamp": 1796566418168,
+            "step": 0
+          },
+          {
+            "key": "recall_error_burst",
+            "value": 1.0,
+            "timestamp": 1796566418168,
+            "step": 0
+          },
+          {
+            "key": "recall_latency_degradation",
+            "value": 1.0,
+            "timestamp": 1796566418168,
+            "step": 0
+          },
+          {
+            "key": "recall_memory_leak",
+            "value": 0.8424543946932007,
+            "timestamp": 1796566418168,
+            "step": 0
+          },
+          {
+            "key": "onnx_max_abs_diff",
+            "value": 0.0,
+            "timestamp": 1796566422161,
+            "step": 0
+          },
+          {
+            "key": "torch_ms_b1",
+            "value": 0.08271023700001479,
+            "timestamp": 1796566422161,
+            "step": 0
+          },
+          {
+            "key": "ort_ms_b1",
+            "value": 0.014545729000019492,
+            "timestamp": 1796566422161,
+            "step": 0
+          },
+          {
+            "key": "torch_ms_b256",
+            "value": 0.22036688500065793,
+            "timestamp": 1796566422161,
+            "step": 0
+          },
+          {
+            "key": "ort_ms_b256",
+            "value": 0.12021827000012308,
+            "timestamp": 1796566422161,
+            "step": 0
+          }
+        ],
+        "params": [
+          {
+            "key": "model_dir",
+            "value": "models/run-b"
+          },
+          {
+            "key": "run_name",
+            "value": "ae-h64-b4"
+          },
+          {
+            "key": "epochs",
+            "value": "25"
+          },
+          {
+            "key": "batch_size",
+            "value": "64"
+          },
+          {
+            "key": "lr",
+            "value": "0.001"
+          },
+          {
+            "key": "hidden",
+            "value": "64"
+          },
+          {
+            "key": "bottleneck",
+            "value": "4"
+          },
+          {
+            "key": "seed",
+            "value": "42"
+          },
+          {
+            "key": "n_params",
+            "value": "17156"
+          },
+          {
+            "key": "torch_version",
+            "value": "2.3.1+cpu"
+          },
+          {
+            "key": "window",
+            "value": "32"
+          },
+          {
+            "key": "threshold_percentile",
+            "value": "99.5"
+          }
+        ],
+        "tags": [
+          {
+            "key": "mlflow.user",
+            "value": "ubuntu"
+          },
+          {
+            "key": "mlflow.source.name",
+            "value": "src/train.py"
+          },
+          {
+            "key": "mlflow.source.type",
+            "value": "LOCAL"
+          },
+          {
+            "key": "mlflow.runName",
+            "value": "ae-h64-b4"
+          },
+          {
+            "key": "mlflow.log-model.history",
+            "value": "[{\"run_id\": \"8f0f815b2cd643fda66bdbf59f4526da\", \"artifact_path\": \"onnx_model\", \"utc_time_created\": \"2026-12-06 14:13:42.184020\", \"flavors\": {\"python_function\": {\"loader_module\": \"mlflow.onnx\", \"python_version\": \"3.12.3\", \"data\": \"model.onnx\", \"env\": {\"conda\": \"conda.yaml\", \"virtualenv\": \"python_env.yaml\"}}, \"onnx\": {\"onnx_version\": \"1.16.1\", \"data\": \"model.onnx\", \"providers\": [\"CUDAExecutionProvider\", \"CPUExecutionProvider\"], \"onnx_session_options\": null, \"code\": null}}, \"model_uuid\": \"1f2dbd29da6d4873b6f3730a52cc26aa\", \"mlflow_version\": \"2.14.3\", \"signature\": {\"inputs\": \"[{\\\"type\\\": \\\"tensor\\\", \\\"tensor-spec\\\": {\\\"dtype\\\": \\\"float32\\\", \\\"shape\\\": [-1, 32, 4]}}]\", \"outputs\": \"[{\\\"type\\\": \\\"tensor\\\", \\\"tensor-spec\\\": {\\\"dtype\\\": \\\"float32\\\", \\\"shape\\\": [-1, 32, 4]}}]\", \"params\": null}, \"model_size_bytes\": 70520}]"
+          }
+        ]
+      },
+      "inputs": {}
+    }
+  ]
+}

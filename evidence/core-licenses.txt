@@ -1,0 +1,8 @@
+ Name          Version    License                 
+ mlflow        2.14.3     Apache Software License 
+ numpy         1.26.4     BSD License             
+ onnx          1.16.1     Apache License v2.0     
+ onnxruntime   1.18.1     MIT License             
+ pandas        2.2.2      BSD License             
+ scikit-learn  1.5.1      BSD License             
+ torch         2.3.1+cpu  BSD License             

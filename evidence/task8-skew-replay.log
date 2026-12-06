@@ -1,0 +1,5 @@
+windows replayed : 10049 in 3.1s
+max |score diff| : 9.532e+02
+flag agreement   : 9945/10049 (98.965%)
+service F1       : 0.947
+PARITY FAILED: training/serving skew suspected

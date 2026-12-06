@@ -1,0 +1,11 @@
+{
+  "run_id": "8f0f815b2cd643fda66bdbf59f4526da",
+  "window": 32,
+  "n_features": 4,
+  "hidden": 64,
+  "bottleneck": 4,
+  "seed": 42,
+  "val_loss": 0.1948598474264145,
+  "variant": "fp32",
+  "arch": "dense"
+}

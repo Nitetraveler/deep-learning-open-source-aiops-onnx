@@ -1,0 +1,10 @@
+{
+  "windows": 10049,
+  "preprocessing_max_difference": 1.52587890625e-05,
+  "previous_score_max_difference": 0.0039825439453125,
+  "f1": 0.9550396708786365,
+  "threshold": 0.3244699072837829,
+  "batch_size": 256,
+  "preprocessing_dtype": "float32",
+  "model_source": "actual deployed INT8 artifact"
+}

@@ -1,0 +1,51 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 600B done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/python:3.12.3-slim
+#2 DONE 0.3s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [1/7] FROM docker.io/library/python:3.12.3-slim@sha256:afc139a0a640942491ec481ad8dda10f2c5b753f5c969393b12480155fe15a63
+#4 resolve docker.io/library/python:3.12.3-slim@sha256:afc139a0a640942491ec481ad8dda10f2c5b753f5c969393b12480155fe15a63 0.0s done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 27.48kB done
+#5 DONE 0.0s
+
+#6 [3/7] COPY requirements.txt .
+#6 CACHED
+
+#7 [4/7] RUN pip install --no-cache-dir -r requirements.txt
+#7 CACHED
+
+#8 [2/7] WORKDIR /app
+#8 CACHED
+
+#9 [5/7] COPY app.py .
+#9 CACHED
+
+#10 [6/7] COPY model/ /app/model/
+#10 DONE 0.1s
+
+#11 [7/7] RUN useradd --create-home --uid 10001 appuser
+#11 DONE 0.4s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 0.3s done
+#12 exporting manifest sha256:9f288f1f369c3910d7a3ee067605e690aaf06d77cb25df9760214af6922226b6
+#12 exporting manifest sha256:9f288f1f369c3910d7a3ee067605e690aaf06d77cb25df9760214af6922226b6 0.0s done
+#12 exporting config sha256:23f8c2cc71f7ac4d0af86c8538d08a3f7fbbc9f8056945893935de6b36b39390 0.0s done
+#12 exporting attestation manifest sha256:e886e86703069d56650c964eb8f3b005bff70b9039928e100b96a8c660aefca1 0.0s done
+#12 exporting manifest list sha256:1b34ce0b9280e44c4ce5cc595c5f6c605c20fa15a1f1f8b6ade5540036735865 0.0s done
+#12 naming to docker.io/library/aiops-ae:2.0-int8
+#12 naming to docker.io/library/aiops-ae:2.0-int8 done
+#12 unpacking to docker.io/library/aiops-ae:2.0-int8 0.1s done
+#12 DONE 0.5s

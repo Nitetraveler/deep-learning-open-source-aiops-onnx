@@ -1,0 +1,30 @@
+{
+  "bytes": 52047,
+  "ort_ms_b1": 0.09353904950000924,
+  "threshold": 0.32167695522308287,
+  "percentile": 99.5,
+  "f1": 0.9556794834164954,
+  "precision": 0.9661721068249258,
+  "recall": 0.9454123112659698,
+  "fpr": 0.006845202353788879,
+  "tp": 1628,
+  "fp": 57,
+  "fn": 94,
+  "tn": 8270,
+  "operators": [
+    "Add",
+    "Concat",
+    "Constant",
+    "ConstantOfShape",
+    "Expand",
+    "Gather",
+    "Gemm",
+    "LSTM",
+    "MatMul",
+    "Shape",
+    "Squeeze",
+    "Tile",
+    "Transpose",
+    "Unsqueeze"
+  ]
+}

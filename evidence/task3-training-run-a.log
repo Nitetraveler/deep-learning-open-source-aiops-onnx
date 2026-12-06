@@ -1,0 +1,8 @@
+2026/12/06 14:10:37 INFO mlflow.tracking.fluent: Experiment with name 'aiops-anomaly-ae' does not exist. Creating a new experiment.
+epoch   1  train_loss=0.4526  val_loss=0.2312
+epoch   5  train_loss=0.1936  val_loss=0.1984
+epoch  10  train_loss=0.1841  val_loss=0.1880
+epoch  15  train_loss=0.1738  val_loss=0.1794
+epoch  20  train_loss=0.1660  val_loss=0.1723
+epoch  25  train_loss=0.1600  val_loss=0.1675
+run_id=c720e508346f485ba98b75301b4c3971  params=18704  time=5.7s  saved to models/run-a

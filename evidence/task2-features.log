@@ -1,0 +1,6 @@
+train rows=7200 val rows=2880 test rows=10080
+X_train (3585, 32, 4)
+X_val   (1425, 32, 4)
+X_test  (10049, 32, 4)
+anomalous test windows: 1722 of 10049
+scaler mean: [ 34.99  55.04 132.61   0.64] std: [14.42  3.82 17.37  0.1 ]

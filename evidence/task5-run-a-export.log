@@ -1,0 +1,11 @@
+onnx file: models/run-a/ae.onnx (74.6 KiB) opset=17
+input 'window' dims=['batch', 32, 4]
+ops: ['Constant', 'Flatten', 'Gemm', 'Relu', 'Reshape']
+parity: max |torch - onnxruntime| = 0.00e+00
+  torch_ms_b1      0.0832 ms
+  ort_ms_b1        0.0164 ms
+  torch_ms_b256    0.2203 ms
+  ort_ms_b256      0.1280 ms
+Successfully registered model 'aiops-window-ae'.
+Created version '1' of model 'aiops-window-ae'.
+exported, logged and registered

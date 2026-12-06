@@ -1,0 +1,3 @@
+Offline windows: 10049
+Deployed INT8 F1: 0.9550396708786365
+PASS: Offline scores generated from actual deployed model

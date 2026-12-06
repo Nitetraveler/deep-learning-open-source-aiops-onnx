@@ -1,0 +1,3 @@
+CONTAINER ID   IMAGE               COMMAND                  CREATED          STATUS                    PORTS                      NAMES
+4420de677f04   aiops-ae:2.0-int8   "uvicorn app:app --h…"   2 minutes ago    Up 2 minutes (healthy)    127.0.0.1:8002->8000/tcp   aiops-ae-green
+5a98694b9aae   aiops-ae:1.0        "uvicorn app:app --h…"   11 minutes ago   Up 11 minutes (healthy)   127.0.0.1:8000->8000/tcp   aiops-ae

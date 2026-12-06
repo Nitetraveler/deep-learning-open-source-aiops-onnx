@@ -1,0 +1,4 @@
+IMAGE                ID             DISK USAGE   CONTENT SIZE   EXTRA
+aiops-ae:1.0         a7535432f157        524MB          118MB   U    
+aiops-ae:2.0-int8    1b34ce0b9280        524MB          118MB   U    
+hello-world:latest   1e4c05b897a7       25.9kB         9.49kB        

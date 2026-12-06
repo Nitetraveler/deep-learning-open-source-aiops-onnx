@@ -1,0 +1,14 @@
+/home/ubuntu/dl-aiops/.venv/lib/python3.12/site-packages/torch/onnx/symbolic_opset9.py:4661: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with LSTM can cause an error when running the ONNX model with a different batch size. Make sure to save the model with a batch size of 1, or define the initial states (h0/c0) as inputs of the model. 
+  warnings.warn(
+onnx file: models/run-c/ae.onnx (50.8 KiB) opset=17
+input 'window' dims=['batch', 32, 4]
+ops: ['Add', 'Concat', 'Constant', 'ConstantOfShape', 'Expand', 'Gather', 'Gemm', 'LSTM', 'MatMul', 'Shape', 'Squeeze', 'Tile', 'Transpose', 'Unsqueeze']
+parity: max |torch - onnxruntime| = 5.96e-07
+  torch_ms_b1      0.8074 ms
+  ort_ms_b1        0.1575 ms
+  torch_ms_b256    8.3419 ms
+  ort_ms_b256      9.2036 ms
+Registered model 'aiops-window-ae' already exists. Creating a new version of this model...
+2026/12/06 14:24:33 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: aiops-window-ae, version 3
+Created version '3' of model 'aiops-window-ae'.
+exported, logged and registered

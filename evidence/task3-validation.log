@@ -1,0 +1,10 @@
+reloaded val_loss=0.167536 logged=0.167536
+PASS: train_loss: 25 tracked epochs
+PASS: val_loss: 25 tracked epochs
+Run ID: c720e508346f485ba98b75301b4c3971
+MLflow status: FINISHED
+Training seconds: 5.7342430490000424
+PASS: Model artifacts tracked
+PASS: Reloaded model matches recorded validation loss
+PASS: TODO 5 training loop
+Task 3 OK

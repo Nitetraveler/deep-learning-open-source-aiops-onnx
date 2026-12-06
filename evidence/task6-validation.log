@@ -1,0 +1,11 @@
+{
+  "registered_name": "aiops-window-ae",
+  "champion_version": "1",
+  "run_id": "c720e508346f485ba98b75301b4c3971",
+  "f1": 0.9629629629629629,
+  "registered_versions": 2
+}
+PASS: At least two registered versions
+PASS: Champion alias resolves correctly
+PASS: Highest-F1 candidate promoted
+Task 6 OK

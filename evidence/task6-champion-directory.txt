@@ -1,0 +1,1 @@
+CHAMPION_DIR=models/run-a

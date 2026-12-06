@@ -1,0 +1,7 @@
+epoch   1  train_loss=0.6195  val_loss=0.2924
+epoch   5  train_loss=0.2063  val_loss=0.2104
+epoch  10  train_loss=0.1994  val_loss=0.2049
+epoch  15  train_loss=0.1979  val_loss=0.2035
+epoch  20  train_loss=0.1973  val_loss=0.2027
+epoch  25  train_loss=0.1971  val_loss=0.2025
+run_id=5f525d7b2c4044c6b1e78f151e1d064b  params=11924  time=27.1s  saved to models/run-c

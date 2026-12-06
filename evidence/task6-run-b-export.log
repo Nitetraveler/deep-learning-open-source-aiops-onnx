@@ -1,0 +1,12 @@
+onnx file: models/run-b/ae.onnx (68.6 KiB) opset=17
+input 'window' dims=['batch', 32, 4]
+ops: ['Constant', 'Flatten', 'Gemm', 'Relu', 'Reshape']
+parity: max |torch - onnxruntime| = 0.00e+00
+  torch_ms_b1      0.0827 ms
+  ort_ms_b1        0.0145 ms
+  torch_ms_b256    0.2204 ms
+  ort_ms_b256      0.1202 ms
+Registered model 'aiops-window-ae' already exists. Creating a new version of this model...
+2026/12/06 14:13:42 INFO mlflow.store.model_registry.abstract_store: Waiting up to 300 seconds for model version to finish creation. Model name: aiops-window-ae, version 2
+Created version '2' of model 'aiops-window-ae'.
+exported, logged and registered

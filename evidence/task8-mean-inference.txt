@@ -1,0 +1,1 @@
+mean ONNX inference: 0.619 ms over 2046 calls

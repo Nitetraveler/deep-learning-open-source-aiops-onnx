@@ -1,0 +1,10 @@
+{
+  "arch": "lstm",
+  "run_id": "5f525d7b2c4044c6b1e78f151e1d064b",
+  "window": 32,
+  "n_features": 4,
+  "hidden": 32,
+  "bottleneck": 16,
+  "seed": 42,
+  "val_loss": 0.20245793461799622
+}
